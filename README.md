@@ -1,59 +1,273 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Berikut **README.md lengkap** untuk project SIAKAD Laravel kamu (CRUD + Auth + Dashboard statistik + KRS + tema maroon putih).
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+---
 
-## About Laravel
+# 📚 SIAKAD (Sistem Informasi Akademik) - Laravel 12
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Sistem Informasi Akademik sederhana berbasis **Laravel 12** dengan fitur CRUD lengkap untuk Dosen, Mahasiswa, Mata Kuliah, Jadwal, dan KRS serta Dashboard Statistik Admin.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🚀 Teknologi yang digunakan
 
-## Learning Laravel
+* Laravel 12
+* PHP 8.2+
+* MySQL / MariaDB
+* Tailwind CSS
+* Laravel Breeze (Authentication)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🎯 Fitur Aplikasi
 
-## Laravel Sponsors
+### 🔐 Authentication
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+* Login
+* Register
+* Logout
+* Middleware Auth
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 👨‍🏫 Data Dosen (CRUD)
 
-## Contributing
+* Tambah Dosen
+* Edit Dosen
+* Hapus Dosen
+* Lihat Data Dosen
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Field:
 
-## Code of Conduct
+* NIDN
+* Nama Dosen
+* Email
+* No HP
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+### 🎓 Data Mahasiswa (CRUD)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+* Tambah Mahasiswa
+* Edit Mahasiswa
+* Hapus Mahasiswa
+* Lihat Data Mahasiswa
 
-## License
+Field:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+* NIM
+* Nama Mahasiswa
+* Jurusan
+* Angkatan
+
+---
+
+### 📘 Mata Kuliah (CRUD)
+
+* Tambah Mata Kuliah
+* Edit Mata Kuliah
+* Hapus Mata Kuliah
+
+Field:
+
+* Kode MK
+* Nama MK
+* SKS
+* Semester
+
+---
+
+### 📅 Jadwal Kuliah (CRUD)
+
+* Tambah Jadwal
+* Edit Jadwal
+* Hapus Jadwal
+
+Relasi:
+
+* Dosen
+* Mata Kuliah
+
+Field:
+
+* Hari
+* Jam
+* Kelas
+
+---
+
+### 🧾 KRS (Kartu Rencana Studi)
+
+* Mahasiswa dapat melihat jadwal
+* Mengambil mata kuliah
+* Menghapus KRS
+* Melihat daftar KRS
+
+Relasi:
+
+* Mahasiswa → Jadwal
+
+---
+
+### 📊 Dashboard Admin (Statistik)
+
+Menampilkan jumlah data:
+
+* Jumlah Mahasiswa (`Mahasiswa::count()`)
+* Jumlah Dosen (`Dosen::count()`)
+* Jumlah Mata Kuliah (`Matakuliah::count()`)
+* Jumlah Jadwal (`Jadwal::count()`)
+* Jumlah KRS (`Krs::count()`)
+
+---
+
+## 🎨 Tampilan UI
+
+* Tema **Maroon & Putih**
+* Menggunakan Tailwind CSS
+* Card dashboard modern
+* Responsive design
+
+---
+
+## ⚙️ Instalasi Project
+
+### 1. Clone / Copy Project
+
+```bash
+git clone <repo-kamu>
+cd siakad
+```
+
+---
+
+### 2. Install Dependency
+
+```bash
+composer install
+npm install
+```
+
+---
+
+### 3. Setup Environment
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+---
+
+### 4. Setup Database
+
+Edit `.env`:
+
+```env
+DB_DATABASE=siakad
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+---
+
+### 5. Jalankan Migration
+
+```bash
+php artisan migrate
+```
+
+---
+
+### 6. Jalankan Server
+
+```bash
+php artisan serve
+```
+
+---
+
+## 📁 Struktur Folder Penting
+
+```
+app/
+ ├── Models/
+ │    ├── Dosen.php
+ │    ├── Mahasiswa.php
+ │    ├── Matakuliah.php
+ │    ├── Jadwal.php
+ │    └── Krs.php
+
+app/Http/Controllers/
+ ├── DosenController.php
+ ├── MahasiswaController.php
+ ├── MatakuliahController.php
+ ├── JadwalController.php
+ └── KrsController.php
+
+resources/views/
+ ├── dashboard/
+ ├── dosen/
+ ├── mahasiswa/
+ ├── matakuliah/
+ ├── jadwal/
+ └── krs/
+```
+
+---
+
+## 🔗 Route Utama
+
+```php
+Route::resource('dosen', DosenController::class);
+Route::resource('mahasiswa', MahasiswaController::class);
+Route::resource('matakuliah', MatakuliahController::class);
+Route::resource('jadwal', JadwalController::class);
+Route::resource('krs', KrsController::class);
+```
+
+Dashboard:
+
+```php
+Route::get('/dashboard', function () {
+    return view('dashboard.dashboard', [
+        'mahasiswa' => Mahasiswa::count(),
+        'dosen' => Dosen::count(),
+        'matakuliah' => Matakuliah::count(),
+        'jadwal' => Jadwal::count(),
+        'krs' => Krs::count(),
+    ]);
+})->middleware('auth');
+```
+
+---
+
+## 🧠 Catatan Penting
+
+* Pastikan relasi Eloquent sudah benar
+* Pastikan `fillable` di model sudah diisi
+* Gunakan `php artisan optimize:clear` jika ada error route/view
+* Pastikan migration tidak error
+
+---
+
+## 📌 Status Project
+
+✔ CRUD Lengkap
+✔ Relasi Database
+✔ Auth System
+✔ Dashboard Statistik
+✔ KRS System
+✔ UI Maroon White Theme
+
+---
+
+## 🔥 Pengembangan Lanjutan (Opsional)
+
+* Role Admin & Mahasiswa
+* Validasi lebih ketat
+* Export KRS PDF
+* Filter jadwal per semester
+* API Laravel
+
+
+🔥 versi **professional SIAKAD kampus (pakai role + dashboard real UI + export PDF + grafik chart)**
